@@ -1,0 +1,13 @@
+﻿# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Logs/
+/UserSettings/
+*.csproj
+*.sln
+*.user
+*.userprefs
+/Assets/External/
